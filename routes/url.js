@@ -13,4 +13,4 @@ router.get("/:shortId",handleRedirectURL);
 router.get("/Analytics/:shortId",handleAnalytics);
 
 
-module.exports=router;
+module.exports=router;        
